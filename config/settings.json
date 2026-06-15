@@ -1,0 +1,67 @@
+{
+    "model": {
+        "path": "E:/project/IASRSystem/CohereXModel",
+        "name": "CohereLabs/cohere-transcribe-03-2026",
+        "device": "cuda",
+        "device_index": 0,
+        "compute_type": "default",
+        "language": "zh",
+        "vad_method": "pyannote",
+        "vad_onset": 0.5,
+        "vad_offset": 0.5,
+        "batch_size": 1,
+        "chunk_size": 30.0,
+        "suppress_numerals": false,
+        "punctuation": true,
+        "max_new_tokens": 448,
+        "align_backend": "wav2vec2",
+        "align_model": null,
+        "lid_method": "speechbrain",
+        "slice_mode": "full",
+        "slice_duration": 30.0
+    },
+    "video": {
+        "fps": 30,
+        "hw_acceleration": true,
+        "double_buffer": true
+    },
+    "audio": {
+        "sample_rate": 16000,
+        "energy_threshold_ratio": 0.03,
+        "min_silence_len_ms": 300,
+        "min_audio_len_ms": 500,
+        "window_size": 1024
+    },
+    "subtitle": {
+        "font": "优设好身体",
+        "font_size": 28,
+        "color": "#ffff00",
+        "background_color": "#185551",
+        "background_alpha": 41,
+        "position": "bottom",
+        "margin_bottom": 50,
+        "outline": true,
+        "outline_color": "#00ff7f",
+        "outline_width": 2,
+        "max_chars_per_line": 100,
+        "sync_offset": 0.0,
+        "max_chars_per_segment": 20
+    },
+    "export": {
+        "format": "mp4",
+        "codec": "h264",
+        "bitrate": "5000k",
+        "output_dir": "./output"
+    },
+    "performance": {
+        "max_memory_mb": 4096,
+        "max_gpu_batch_size": 1,
+        "asr_thread_count": 2,
+        "temp_cleanup_on_exit": true
+    },
+    "paths": {
+        "temp_dir": "./temp",
+        "model_dir": "./models",
+        "output_dir": "./output"
+    }
+}

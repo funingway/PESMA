@@ -1,0 +1,5 @@
+main() started
+frozen=False
+PROJECT_ROOT=E:\project\IASRSystem
+USER_DATA_ROOT=E:\project\IASRSystem
+executable=D:\ProgramData\anaconda3\envs\IASR_env\python.exe
